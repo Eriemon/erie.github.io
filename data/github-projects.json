@@ -2,44 +2,44 @@
   "summary": {
     "projects": 6,
     "repositories": 10,
-    "stars": 422
+    "stars": 439
   },
   "projects": [
     {
       "name": "verilog-generator",
-      "stars": 337,
-      "forks": 23,
-      "clones14d": 477
+      "stars": 353,
+      "forks": 26,
+      "clones14d": 1260
     },
     {
       "name": "hls-generator",
-      "stars": 34,
+      "stars": 35,
       "forks": 7,
-      "clones14d": 59
+      "clones14d": 75
     },
     {
       "name": "remote-ssh",
       "stars": 15,
       "forks": 2,
-      "clones14d": 47
+      "clones14d": 77
     },
     {
       "name": "agents-md-generator",
       "stars": 15,
       "forks": 4,
-      "clones14d": 67
+      "clones14d": 97
     },
     {
       "name": "fpga-assets",
       "stars": 2,
       "forks": 0,
-      "clones14d": 5
+      "clones14d": 1
     },
     {
       "name": "vcs-verdi-developer",
       "stars": 9,
       "forks": 1,
-      "clones14d": 24
+      "clones14d": 30
     }
   ]
 }

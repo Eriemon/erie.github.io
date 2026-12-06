@@ -19,7 +19,7 @@
 
 ## Overview
 
-This repository powers [Eriemon.github.io](https://Eriemon.github.io), the personal academic homepage of Jiyuan Liu, a PhD student at Southeast University. The site presents research interests in AI–Quantum–FPGA Collaborative Computing, 19 publications including accepted papers, and a GitHub project snapshot of selected projects from 10 public repositories with 422 total stars together with per-card stars, forks, and current 14-day clone counts.
+This repository powers [Eriemon.github.io](https://Eriemon.github.io), the personal academic homepage of Jiyuan Liu, a PhD student at Southeast University. The site presents research interests in AI–Quantum–FPGA Collaborative Computing, 19 publications including accepted papers, and a GitHub project snapshot of selected projects from 10 public repositories with 439 total stars together with per-card stars, forks, and current 14-day clone counts.
 
 The site is intentionally static: it uses plain HTML, CSS, and JavaScript so it can be reviewed easily, deployed through GitHub Pages, and maintained without a build system.
 

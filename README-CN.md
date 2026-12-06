@@ -19,7 +19,7 @@
 
 ## 项目简介
 
-本仓库用于维护 [Eriemon.github.io](https://Eriemon.github.io)，即 Jiyuan Liu 的个人学术主页。主页展示 AI-量子-FPGA协同计算研究方向、19 项论文（含已接收论文），以及一个 GitHub 项目概览区：展示精选项目，全部 10 个公开非 Fork 仓库累计 422 个 Stars，并为每个仓库显示星标、Fork 和当前近 14 天克隆次数。
+本仓库用于维护 [Eriemon.github.io](https://Eriemon.github.io)，即 Jiyuan Liu 的个人学术主页。主页展示 AI-量子-FPGA协同计算研究方向、19 项论文（含已接收论文），以及一个 GitHub 项目概览区：展示精选项目，全部 10 个公开非 Fork 仓库累计 439 个 Stars，并为每个仓库显示星标、Fork 和当前近 14 天克隆次数。
 
 站点采用纯静态实现：只包含 HTML、CSS 和 JavaScript，便于审阅、维护和通过 GitHub Pages 直接部署。
 
